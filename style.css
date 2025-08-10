@@ -1,0 +1,106 @@
+*{
+  margin:0;
+  padding:0;
+
+}
+
+.Title {
+  text-align: center;
+  color: #ff4d94;
+  font-size: 50px;
+  margin-top: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+  text-align: center;
+  font-size: 20px;
+  color: #000000;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  align-items: center;
+  color: #9db8d3;
+  background-color: rgb(245, 214, 171);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+
+.game{
+  height:60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 1.3vmin;
+}
+
+.box{
+  height:18vmin;
+  width:18vmin;
+  background-color: darksalmon;
+  box-shadow: #000000 0px 0px 10px  ;
+  border-radius: 1rem;
+  border: 2px solid #000000;
+  font-size: 9vmin;
+  color: rgb(69, 31, 4);
+}
+
+.box:hover{
+  background-color: #e07051;
+  box-shadow: #000000 0px 0px 20px ;
+}
+
+.box:active{
+  background-color: #d05b3c;
+  box-shadow: #000000 0px 0px 5px ;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center; /* centers horizontally */
+  align-items: center;    /* centers vertically */
+  flex-direction: row; /* stacks buttons vertically */
+  gap: 20px;                /* space between buttons */
+  margin-top: 13px;         /* space above the buttons */
+}
+
+.reset-btn {
+  display: flex;
+  justify-content: center;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #3584a2;
+  color: white;
+  border: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #1768a2;
+  box-shadow: #000000 0px 0px 10px ;
+  transition: background-color 0.3s ease;
+}
+
+#new-btn {
+  display: flex;
+  justify-content: center;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #3584a2;
+  color: white;
+  border: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#new-btn:hover {
+  background-color: #1768a2;
+  box-shadow: #000000 0px 0px 10px ;
+}
